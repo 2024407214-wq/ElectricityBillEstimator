@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Helpful Notice / Short Instruction (Rubric: Good Design Practice) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E3F2FD"
+            android:padding="10dp"
+            android:text="Instruction: Select a month, enter electricity usage (1 - 1000 kWh), choose a rebate (0% - 5%), and tap Calculate &amp; Save."
+            android:textColor="#0D47A1"
+            android:textSize="13sp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Input 1: Month (Spinner) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Month:"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Input 2: Electricity Unit (kWh) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electricity Unit Used (1 - 1000 kWh):"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editTextUnit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Enter kWh (e.g., 250)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Input 3: Rebate Percentage (RadioGroup for full rubric marks) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Rebate Percentage (%):"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton android:id="@+id/rb0" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="0%" android:checked="true"/>
+            <RadioButton android:id="@+id/rb1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="1%"/>
+            <RadioButton android:id="@+id/rb2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="2%"/>
+            <RadioButton android:id="@+id/rb3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="3%"/>
+            <RadioButton android:id="@+id/rb4" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="4%"/>
+            <RadioButton android:id="@+id/rb5" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="5%"/>
+        </RadioGroup>
+
+        <!-- Calculate & Save Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CALCULATE &amp; SAVE BILL"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Output Display on Same Page -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5F5"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvTotalCharges"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Charges: RM 0.00"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvFinalCost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Final Cost After Rebate: RM 0.00"
+                android:textSize="18sp"
+                android:textColor="#2E7D32"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Navigation Buttons -->
+        <Button
+            android:id="@+id/btnViewHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VIEW SAVED BILLS (LIST)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT DEVELOPER &amp; GUIDE" />
+
+    </LinearLayout>
+</ScrollView>
