@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/profile_pic"
+            android:contentDescription="Student Photo"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SITI ZULAIKHA BINTI ZAID"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2024407214"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ICT602 - Mobile Technology and Development"
+            android:textSize="15sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/2024407214-wq/ElectricityBillEstimator"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:text="How to Use This Application:\n\n1. On the main screen, select the billing month (January - December).\n2. Enter the electricity units consumed in kWh (between 1 and 1000).\n3. Choose the applicable rebate percentage (0% - 5%).\n4. Tap 'Calculate &amp; Save Bill' to view Total Charges and Final Cost.\n5. Tap 'View Saved Bills' to see your monthly history.\n6. Tap any item in the list to view full details, update values, or delete the record."
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Siti Zulaikha Binti Zaid. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnAboutBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK TO CALCULATOR" />
+
+    </LinearLayout>
+</ScrollView>
